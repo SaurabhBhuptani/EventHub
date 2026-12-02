@@ -1,0 +1,337 @@
+/* ============================================================================
+   EventHub — Material 3 Light Pastel Theme
+   ============================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@500;600&display=swap');
+
+:root {
+    /* Material 3 Surface Tokens */
+    --m3-bg: #FAF8FF;
+    --m3-surface: #FFFFFF;
+    --m3-surface-low: #F4F1FA;
+    --m3-surface-container: #EDE8F6;
+    --m3-outline-variant: #E2DCF0;
+
+    /* Pastel Primary (Soft Lavender) */
+    --m3-primary: #6D59A8;
+    --m3-primary-hover: #5B4794;
+    --m3-primary-container: #E9DDFF;
+    --m3-on-primary-container: #24144D;
+
+    /* Pastel Secondary (Soft Mint) */
+    --m3-secondary-container: #D9F4E6;
+    --m3-on-secondary-container: #0F442B;
+
+    /* Pastel Tertiary (Soft Peach/Rose) */
+    --m3-tertiary-container: #FFE4EC;
+    --m3-on-tertiary-container: #52142A;
+
+    /* Semantic Pastels */
+    --m3-success-bg: #DCF5E6;
+    --m3-success-text: #14532D;
+    --m3-success-border: #A7E3BF;
+
+    --m3-warning-bg: #FFF3D6;
+    --m3-warning-text: #6B4400;
+    --m3-warning-border: #FAD689;
+
+    --m3-danger-bg: #FFE4E8;
+    --m3-danger-text: #7F1D1D;
+    --m3-danger-border: #FBB4BF;
+
+    --m3-info-bg: #E3F0FF;
+    --m3-info-text: #1E3A5F;
+    --m3-info-border: #B5D5FF;
+
+    --m3-text: #1D1B20;
+    --m3-text-muted: #5F5A6B;
+    --m3-shadow: 0 4px 20px rgba(109, 89, 168, 0.06);
+    --m3-shadow-hover: 0 8px 28px rgba(109, 89, 168, 0.11);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--m3-bg);
+    color: var(--m3-text);
+    min-height: 100vh;
+}
+
+.mono-code {
+    font-family: 'Roboto Mono', monospace;
+    letter-spacing: 0.04em;
+}
+
+/* Top App Bar (Material 3) */
+.m3-navbar {
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--m3-outline-variant);
+    padding: 0.75rem 0;
+}
+
+.m3-brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--m3-primary) !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.m3-brand-badge {
+    background-color: var(--m3-primary-container);
+    color: var(--m3-on-primary-container);
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* Material 3 Cards */
+.m3-card {
+    background-color: var(--m3-surface);
+    border: 1px solid var(--m3-outline-variant);
+    border-radius: 24px;
+    box-shadow: var(--m3-shadow);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.m3-card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--m3-shadow-hover);
+}
+
+.m3-tonal-card {
+    background-color: var(--m3-surface-low);
+    border: 1px solid var(--m3-outline-variant);
+    border-radius: 20px;
+}
+
+/* Buttons (Material 3 Pill Shapes) */
+.btn-m3-primary {
+    background-color: var(--m3-primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 999px;
+    padding: 0.55rem 1.35rem;
+    font-weight: 600;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-m3-primary:hover,
+.btn-m3-primary:focus {
+    background-color: var(--m3-primary-hover);
+    color: #FFFFFF;
+}
+
+.btn-m3-tonal {
+    background-color: var(--m3-primary-container);
+    color: var(--m3-on-primary-container);
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem 1.2rem;
+    font-weight: 600;
+}
+
+.btn-m3-tonal:hover {
+    background-color: #DECFFF;
+    color: var(--m3-on-primary-container);
+}
+
+.btn-m3-mint {
+    background-color: var(--m3-secondary-container);
+    color: var(--m3-on-secondary-container);
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem 1.2rem;
+    font-weight: 600;
+}
+
+.btn-m3-mint:hover {
+    background-color: #C4ECD7;
+    color: var(--m3-on-secondary-container);
+}
+
+.btn-m3-danger-soft {
+    background-color: var(--m3-danger-bg);
+    color: var(--m3-danger-text);
+    border: 1px solid var(--m3-danger-border);
+    border-radius: 999px;
+    padding: 0.45rem 1.1rem;
+    font-weight: 600;
+}
+
+.btn-m3-danger-soft:hover {
+    background-color: #FFD1D8;
+    color: var(--m3-danger-text);
+}
+
+.btn-m3-outlined {
+    background-color: transparent;
+    color: var(--m3-primary);
+    border: 1px solid var(--m3-outline-variant);
+    border-radius: 999px;
+    padding: 0.45rem 1.1rem;
+    font-weight: 600;
+}
+
+.btn-m3-outlined:hover {
+    background-color: var(--m3-surface-low);
+    color: var(--m3-primary-hover);
+}
+
+/* Tonal Pastel Badges / Chips */
+.m3-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.m3-chip-lavender {
+    background-color: var(--m3-primary-container);
+    color: var(--m3-on-primary-container);
+}
+
+.m3-chip-mint {
+    background-color: var(--m3-success-bg);
+    color: var(--m3-success-text);
+}
+
+.m3-chip-warning {
+    background-color: var(--m3-warning-bg);
+    color: var(--m3-warning-text);
+}
+
+.m3-chip-danger {
+    background-color: var(--m3-danger-bg);
+    color: var(--m3-danger-text);
+}
+
+.m3-chip-info {
+    background-color: var(--m3-info-bg);
+    color: var(--m3-info-text);
+}
+
+.m3-chip-peach {
+    background-color: var(--m3-tertiary-container);
+    color: var(--m3-on-tertiary-container);
+}
+
+/* Segmented Tabs (Material 3) */
+.m3-tabs {
+    background-color: var(--m3-surface-container);
+    padding: 0.35rem;
+    border-radius: 999px;
+    display: inline-flex;
+    gap: 0.25rem;
+    border: 1px solid var(--m3-outline-variant);
+}
+
+.m3-tabs .nav-link {
+    border-radius: 999px;
+    color: var(--m3-text-muted);
+    font-weight: 600;
+    padding: 0.5rem 1.25rem;
+    border: none;
+}
+
+.m3-tabs .nav-link.active {
+    background-color: var(--m3-surface);
+    color: var(--m3-primary);
+    box-shadow: 0 2px 8px rgba(109, 89, 168, 0.12);
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+    border-radius: 14px;
+    border: 1px solid var(--m3-outline-variant);
+    background-color: #FFFFFF;
+    padding: 0.62rem 0.95rem;
+    color: var(--m3-text);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--m3-primary);
+    box-shadow: 0 0 0 3px rgba(109, 89, 168, 0.16);
+}
+
+.form-control:user-invalid,
+.form-select:user-invalid {
+    border-color: #D9536F;
+}
+
+/* Alerts (Pastel Tonal) */
+.alert-success {
+    background-color: var(--m3-success-bg);
+    color: var(--m3-success-text);
+    border: 1px solid var(--m3-success-border);
+    border-radius: 16px;
+}
+
+.alert-warning {
+    background-color: var(--m3-warning-bg);
+    color: var(--m3-warning-text);
+    border: 1px solid var(--m3-warning-border);
+    border-radius: 16px;
+}
+
+.alert-danger {
+    background-color: var(--m3-danger-bg);
+    color: var(--m3-danger-text);
+    border: 1px solid var(--m3-danger-border);
+    border-radius: 16px;
+}
+
+.alert-info {
+    background-color: var(--m3-info-bg);
+    color: var(--m3-info-text);
+    border: 1px solid var(--m3-info-border);
+    border-radius: 16px;
+}
+
+/* Digital Ticket Pass Card */
+.ticket-pass {
+    background: linear-gradient(145deg, #FFFFFF 0%, #F4F0FF 100%);
+    border: 1px solid var(--m3-outline-variant);
+    border-radius: 28px;
+    box-shadow: var(--m3-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.ticket-divider {
+    border-top: 2px dashed var(--m3-outline-variant);
+    margin: 1.5rem 0;
+}
+
+/* Tables */
+.table-m3 {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table-m3 thead th {
+    background-color: var(--m3-surface-low);
+    color: var(--m3-text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--m3-outline-variant);
+    padding: 0.85rem 1rem;
+}
+
+.table-m3 tbody td {
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--m3-outline-variant);
+}

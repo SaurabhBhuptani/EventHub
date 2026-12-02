@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizer Dashboard — EventHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main class="container py-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div>
+                <h1 class="h3 fw-bold mb-1">Organizer Dashboard</h1>
+                <p class="text-muted small mb-0" id="orgSubtitle">Manage your academic events, seat capacity, and check-ins.</p>
+            </div>
+            <a href="event-form.html" class="btn btn-m3-primary">+ Create New Event</a>
+        </div>
+
+        <div id="org-alert"></div>
+
+        <div class="row g-4" id="organizerEventsGrid">
+            <div class="col-12 text-muted">Loading your events...</div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/organizer-dashboard.js"></script>
+</body>
+</html>
